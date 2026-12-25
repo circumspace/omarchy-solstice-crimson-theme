@@ -25,15 +25,15 @@ selection_background = "#A93F6C"
 selection_foreground = "#FFFFFF"
 
 background           = "#F2E9D9"
-dark_background      = "#65819C"
-darker_background    = "#53635E"
-lighter_background   = "#D5E1DD"
+dark_background      = "#91707E"
+darker_background    = "#64525A"
+lighter_background   = "#DFD7DA"
 
 foreground           = "#000000"
-dark_foreground      = "#53635E"
-light_foreground     = "#53635E"
+dark_foreground      = "#64525A"
+light_foreground     = "#64525A"
 bright_foreground    = "#000000"
-muted                = "#53635E"
+muted                = "#64525A"
 
 # Semantic colors without a color0..color15 slot.
 orange               = "#C2591E"   # battery/low indicators; not yellow

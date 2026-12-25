@@ -1,21 +1,21 @@
 # Solstice Crimson — palette reference
 # Built on the original Solaris CDE "Crimson4" palette (palettes/Crimson4.dp
 # in netrunner01/cde; also shipped in NsCDE's collection). A distinct member
-# of the CDE Crimson family: deep crimson + sage chrome + warm sand canvas.
+# of the CDE Crimson family: deep crimson + rose-tinted chrome + warm sand canvas.
 # Every core color below is byte-exact from the 48-bit original.
 
 rose              #A93F6C   # slot 1, exact — selection, active titlebar, focus
-chrome            #9CB9AF   # slot 2, exact — sage-grey panels, bars, menubars
+chrome            #91707E   # rose-tinted dark_background — panels, bars, menubars
                             # (gtk css + wallpaper generator base = desktop chrome)
-steel             #65819C   # slot 3, exact — troughs, recessed, inactive border
+steel             #64525A   # rose-tinted darker_background — troughs, recessed
 canvas            #F2E9D9   # slot 4, exact — terminal / text-editor background
                             # (Omarchy terminal templates bind background here)
 ink               #000000   # primary foreground
-muted             #53635E   # secondary text (Motif bottomShadow of chrome)
+muted             #64525A   # secondary text (rose-tinted bottomShadow of chrome)
 
 # Motif-derived bevels from chrome (CDE computes these at runtime; no .dp source)
-bevel_light       #D5E1DD   # raised highlight edges (topShadow)
-shadow            #53635E   # deepest bevel shadows (bottomShadow)
+bevel_light       #DFD7DA   # raised highlight edges (topShadow, rose-tinted)
+shadow            #64525A   # deepest bevel shadows (bottomShadow, rose-tinted)
 
 # ANSI 16 (terminal)
 color00  black    #F2E9D9  # pinned to background/canvas by the resolver
