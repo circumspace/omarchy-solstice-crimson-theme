@@ -30,51 +30,52 @@ darker_background    = "#53635E"
 lighter_background   = "#D5E1DD"
 
 foreground           = "#000000"
-dark_foreground      = "#4A5953"
-light_foreground     = "#4A5953"
+dark_foreground      = "#53635E"
+light_foreground     = "#53635E"
 bright_foreground    = "#000000"
-muted                = "#4A5953"
+muted                = "#53635E"
 
 # Semantic colors without a color0..color15 slot.
-orange               = "#A74D1A"   # battery/low indicators; not yellow
-brown                = "#786349"
+orange               = "#C2591E"   # battery/low indicators; not yellow
+brown                = "#8B7355"
 
 # Semantic names the templates consume, spelled out so `omarchy agent look
 # theme` and the theme contract read the same palette the resolver derives
 # from color0..color15 below. Same values, no visual change.
-red                  = "#BA3B3B"
+red                  = "#C23D3D"
 yellow               = "#836527"
-green                = "#426D51"
-cyan                 = "#466B6B"
-blue                 = "#476899"
+green                = "#4A7A5A"
+cyan                 = "#5A8A8A"
+blue                 = "#4A6DA0"
 magenta              = "#A93F6C"
-bright_red           = "#BC3535"
-bright_yellow        = "#7C631E"
-bright_green         = "#4A7157"
-bright_cyan          = "#4C7070"
-bright_blue          = "#496998"
-bright_magenta       = "#B43E72"
+bright_red           = "#CF5555"
+bright_yellow        = "#957724"
+bright_green         = "#5A8A6A"
+bright_cyan          = "#5F8C8C"
+bright_blue          = "#5A7DB0"
+bright_magenta       = "#CA6592"
 
 # ── Hyprland borders ───────────────────────────────────────────────────────
 hyprland_active_border   = "#A93F6C"
 hyprland_inactive_border = "#65819C"
 
 # ── ANSI 16-color palette (canonical) ──────────────────────────────────────
-# Yellows are hue-preserved darkenings of the CDE-extracted ambers, meeting
-# 4.5:1 (color3, color11) on the sand canvas.
+# The original Crimson4.dp-extracted CDE palette, slot-exact. Every color
+# clears the contract's 3:1 floor on the sand canvas except bright cyan,
+# which is nudged two steps darker (hue+saturation preserved) to reach 3.1:1.
 color0  = "#F2E9D9"   # black   (pinned to background/canvas by the resolver)
-color1  = "#BA3B3B"   # red
-color2  = "#426D51"   # green
+color1  = "#C23D3D"   # red
+color2  = "#4A7A5A"   # green
 color3  = "#836527"   # yellow
-color4  = "#476899"   # blue
+color4  = "#4A6DA0"   # blue
 color5  = "#A93F6C"   # magenta (rose accent)
-color6  = "#466B6B"   # cyan
+color6  = "#5A8A8A"   # cyan
 color7  = "#000000"   # white   (ink — foreground)
-color8  = "#4A5953"   # br black  (muted)
-color9  = "#BC3535"   # br red
-color10 = "#4A7157"   # br green
-color11 = "#7C631E"   # br yellow
-color12 = "#496998"   # br blue
-color13 = "#B43E72"   # br magenta
-color14 = "#4C7070"   # br cyan
+color8  = "#53635E"   # br black  (muted)
+color9  = "#CF5555"   # br red
+color10 = "#5A8A6A"   # br green
+color11 = "#957724"   # br yellow
+color12 = "#5A7DB0"   # br blue
+color13 = "#CA6592"   # br magenta
+color14 = "#5F8C8C"   # br cyan  (nudged from #6A9A9A to clear 3:1)
 color15 = "#000000"   # br white  (bright foreground)
