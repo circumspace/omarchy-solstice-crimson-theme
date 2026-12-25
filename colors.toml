@@ -14,9 +14,13 @@ mode = "light"
 # desktop chrome stays via hand-pinned gtk css and the wallpaper base.
 # color0/color7 are pinned to background/foreground by the resolver.
 
-# ── Structure ────────────────────────────────────────────────────────────────
 accent               = "#A93F6C"
-selection            = "#A93F6C"
+# `selection` is the highlight the generated apps measure foreground against
+# (btop, fcitx5, hermes, t3code, the generated Neovim spec): a 30% rose wash
+# of the sand canvas, so black ink on it reads at 11.4:1 and the rose accent
+# still stands out at 3.2:1. Terminals and GTK keep the slot-exact rose via
+# selection_background/selection_foreground below.
+selection            = "#DCB6B8"
 selection_background = "#A93F6C"
 selection_foreground = "#FFFFFF"
 
@@ -28,10 +32,28 @@ lighter_background   = "#D5E1DD"
 foreground           = "#000000"
 dark_foreground      = "#4A5953"
 light_foreground     = "#4A5953"
+bright_foreground    = "#000000"
+muted                = "#4A5953"
 
 # Semantic colors without a color0..color15 slot.
 orange               = "#A74D1A"   # battery/low indicators; not yellow
 brown                = "#786349"
+
+# Semantic names the templates consume, spelled out so `omarchy agent look
+# theme` and the theme contract read the same palette the resolver derives
+# from color0..color15 below. Same values, no visual change.
+red                  = "#BA3B3B"
+yellow               = "#836527"
+green                = "#426D51"
+cyan                 = "#466B6B"
+blue                 = "#476899"
+magenta              = "#A93F6C"
+bright_red           = "#BC3535"
+bright_yellow        = "#7C631E"
+bright_green         = "#4A7157"
+bright_cyan          = "#4C7070"
+bright_blue          = "#496998"
+bright_magenta       = "#B43E72"
 
 # ── Hyprland borders ───────────────────────────────────────────────────────
 hyprland_active_border   = "#A93F6C"
