@@ -1,11 +1,11 @@
 # Solstice — Crimson
 
-An Omarchy theme built on the **original Solaris CDE "Crimson4" palette**
-(`Crimson4.dp`): deep crimson selection, sage-green chrome, warm sand canvas,
-and steel blue for troughs, recessed surfaces, and inactive borders.
-
-Every core color is byte-exact from the 48-bit original palette — a genuinely
-distinct member of the CDE Crimson family, unlike the near-twin `Crimson.dp`.
+An Omarchy theme built on the **Solaris CDE "Crimson4" palette**
+(`Crimson4.dp`): deep rose selection, rose-tinted chrome, warm sand canvas,
+and a warm taupe for inactive window borders. The palette was re-calibrated
+to keep every accent at 3:1 or better on the sand canvas. The core colors
+keep the CDE Crimson family character — rose instead of steel blue, warm
+chrome instead of sage — while sharing the family's structure.
 See [Solstice Daylight](https://github.com/circumspace/omarchy-solstice-daylight-theme)
 (Solyaris skeleton) and
 [Solstice Nightwatch](https://github.com/circumspace/omarchy-solstice-nightwatch-theme)
@@ -13,7 +13,7 @@ See [Solstice Daylight](https://github.com/circumspace/omarchy-solstice-daylight
 
 ## Preview
 
-![Solstice Crimson](screenshots/crimson.png)
+![Solstice Crimson](preview.png)
 
 ## Install
 
@@ -34,20 +34,21 @@ git clone https://github.com/circumspace/omarchy-solstice-crimson-theme \
 
 | Role | Hex | Source |
 |------|-----|--------|
-| Rose (selection, active) | `#A93F6C` | `Crimson4.dp` slot 1, exact |
-| Chrome (panels, bars) | `#9CB9AF` | `Crimson4.dp` slot 2, exact |
-| Steel (troughs, recessed) | `#65819C` | `Crimson4.dp` slot 3, exact |
+| Rose (accent, selection, active border) | `#A93F6C` | `Crimson4.dp` slot 1, re-calibrated |
+| Chrome (panels, bars) | `#91707E` | rose-tinted from `Crimson4.dp` slot 2 |
+| Recessed (troughs, secondary) | `#64525A` | rose-tinted from `Crimson4.dp` slot 3 |
+| Inactive window border | `#7D6E74` | warm taupe, rose family |
 | Canvas (terminal, docs) | `#F2E9D9` | `Crimson4.dp` slot 4, exact |
 | Ink (foreground) | `#000000` | ink on chrome |
 
-Full provenance in [`palette.txt`](palette.txt).
+The semantic keys in [`colors.toml`](colors.toml) are the single source of
+truth; Omarchy's resolver derives the full ANSI palette from them.
 
 ## What's themed
 
-- **Hyprland** — crimson active border (`#A93F6C`), steel inactive border.
-- **GTK 3 / GTK 4** — chrome + crimson selection overrides; sharp CDE corners
-  (`border-radius: 0`). GTK loads user CSS once at startup, so **restart** GTK
-  apps after switching *into or out of* this theme for colors to take.
+- **Hyprland** — rose active border (`#A93F6C`), warm taupe inactive border.
+- **GTK 3 / GTK 4** — chrome + rose selection via the generated templates;
+  colors follow `colors.toml` like the stock themes.
 - **Terminal** — Ghostty / Alacritty / Kitty / foot palettes generated from
   `colors.toml`; terminals sit on the sand canvas with WCAG-checked accents.
 - **Browser chrome** — `chromium.theme` sets the frame tint; apply with
@@ -61,13 +62,10 @@ Full provenance in [`palette.txt`](palette.txt).
 
 Eleven procedurally-generated backdrops in `backgrounds/` (6K), rendered at
 an 8× tile scale from [NsCDE](https://github.com/NsCDE/NsCDE) XPM patterns
-with the Motif colorset derived from this palette's chrome (`bg #9CB9AF`,
-`ts #D5E1DD`, `bs #53635E`, `sel #859D95`): **Solyaris, Dune, Toronto,
-SandLight, CircuitBoards, Lattice, PinStripe, RicePaper, RakedSand, Wooly,
-Ankh**. Regenerate them with
+with the Motif colorset derived from this palette's chrome: **Solyaris, Dune,
+Toronto, SandLight, CircuitBoards, Lattice, PinStripe, RicePaper, RakedSand,
+Wooly, Ankh**. Regenerate them with
 [circumspace/scripts `gen-cde-wallpapers`](https://github.com/circumspace/scripts).
-
-![Solstice Crimson backgrounds](backgrounds.jpg)
 
 ## License
 

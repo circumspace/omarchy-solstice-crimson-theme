@@ -53,5 +53,5 @@ bright_magenta       = "#CA6592"
 
 # ── Hyprland borders ───────────────────────────────────────────────────────
 hyprland_active_border   = "#A93F6C"
-hyprland_inactive_border = "#65819C"
+hyprland_inactive_border = "#7D6E74"
 
