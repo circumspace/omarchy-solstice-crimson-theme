@@ -1,25 +1,9 @@
 mode = "light"
 
-# Solstice Crimson — built on the original Solaris CDE "Crimson4" palette
-# (palettes/Crimson4.dp in netrunner01/cde; also in NsCDE's collection).
-# A genuinely distinct member of the CDE Crimson family: deep crimson rose,
-# rose-tinted chrome, warm sand canvas.
-#
-# Rose     #A93F6C  selection, active titlebar, focus, hover
-# Chrome   #91707E  rose-tinted panels, bars, menubars
-# Canvas   #F2E9D9  warm sand terminal / text-editor background
-#
-# The semantic keys below are the single source of truth; the resolver derives
-# the canonical color0..color15 and selection tokens from them, exactly like
-# the stock themes.
-
-accent               = "#A93F6C"
-# `selection` is the highlight the generated apps measure foreground against
-# (btop, fcitx5, hermes, t3code, the generated Neovim spec): a 30% rose wash
-# of the sand canvas, so black ink on it reads at 11.4:1 and the rose accent
-# still stands out at 3.2:1. Terminals and GTK keep the slot-exact rose via
-# selection_background/selection_foreground below.
-selection            = "#DCB6B8"
+# Solstice Crimson — Crimson4.dp: original rose and sand, with rose-tinted chrome instead of sage.
+# btop uses accent on selection. Terminals use the explicit selection pair.
+accent               = "#82254D"
+selection            = "#DCB1BD"
 selection_background = "#A93F6C"
 selection_foreground = "#FFFFFF"
 
@@ -34,24 +18,21 @@ light_foreground     = "#64525A"
 bright_foreground    = "#000000"
 muted                = "#64525A"
 
-# Semantic colors the templates consume (the resolver derives the canonical
-# color0..color15 ANSI slots from these).
-orange               = "#C2591E"   # battery/low indicators; not yellow
-brown                = "#8B7355"
-red                  = "#C23D3D"
-yellow               = "#836527"
-green                = "#4A7A5A"
-cyan                 = "#5A8A8A"
-blue                 = "#4A6DA0"
+# Bright variants use deeper ink on light paper.
+orange               = "#AF491F"
+brown                = "#80613E"
+red                  = "#B83D42"
+yellow               = "#87601B"
+green                = "#44724B"
+cyan                 = "#2F7173"
+blue                 = "#49669B"
 magenta              = "#A93F6C"
-bright_red           = "#CF5555"
-bright_yellow        = "#957724"
-bright_green         = "#5A8A6A"
-bright_cyan          = "#5F8C8C"
-bright_blue          = "#5A7DB0"
-bright_magenta       = "#CA6592"
+bright_red           = "#99152B"
+bright_yellow        = "#774307"
+bright_green         = "#216137"
+bright_cyan          = "#006363"
+bright_blue          = "#264F94"
+bright_magenta       = "#991554"
 
-# ── Hyprland borders ───────────────────────────────────────────────────────
-hyprland_active_border   = "#A93F6C"
+hyprland_active_border = "#A93F6C"
 hyprland_inactive_border = "#7D6E74"
-
