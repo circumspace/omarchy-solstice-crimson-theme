@@ -1,6 +1,6 @@
 # Solstice — Crimson
 
-A warm sand desktop with rose window frames and raspberry prompts. The wallpaper pairs dusty rose with the original sage from [Solaris Crimson4](https://github.com/netrunner01/cde/blob/main/palettes/Crimson4.dp).
+A warm sand desktop with rose highlights, sage panels and steel-blue details, based on [Solaris Crimson4](https://github.com/netrunner01/cde/blob/main/palettes/Crimson4.dp).
 
 ![Solstice Crimson with Neovim, btop, a terminal and Folio on the rose and sage Solyaris wallpaper](preview.png)
 
@@ -33,15 +33,15 @@ Omarchy generates the terminal, editor and shell palettes from [`colors.toml`](c
 
 ## Wallpapers and bar
 
-The preview shows **Solyaris** with the transparent top bar and four equally sized, undimmed windows. The theme leaves your bar layout, fonts, window corners and opacity settings alone.
+The preview shows **Solyaris** with Omarchy’s stock transparent top bar and four equally sized, undimmed windows. The theme leaves your bar layout, fonts, window corners and opacity settings alone.
 
-The [eleven 6K wallpapers](backgrounds/) use [NsCDE](https://github.com/NsCDE/NsCDE) tile patterns at 8× scale. Their colors keep the clock, logo and workspace indicators visible through a clear bar. Cycle wallpapers with `omarchy theme bg next`. For a busy personal photo, try `omarchy bar background glassy` or `omarchy bar background opaque`. Use `omarchy bar background none` to return to a clear bar.
+The [eleven 6K wallpapers](backgrounds/) use [NsCDE](https://github.com/NsCDE/NsCDE) tile patterns at 8× scale. All eleven wallpapers use the same two-color pair: rose `#C797A9` and sage `#9CB9AF`. Their colors keep the clock, logo and workspace indicators visible through a clear bar. Cycle wallpapers with `omarchy theme bg next`. For a busy personal photo, try `omarchy bar background glassy` or `omarchy bar background opaque`. Use `omarchy bar background none` to return to a clear bar.
 
 Captured with [Omarchy Theme Photograph](https://github.com/andreas-bylund/omarchy-theme-photograph).
 
 ## Other Solstice themes
 
-[Daylight](https://github.com/circumspace/omarchy-solstice-daylight-theme) · [Nightwatch](https://github.com/circumspace/omarchy-solstice-nightwatch-theme) · [Reef](https://github.com/circumspace/omarchy-solstice-reef-theme) · [Duskwatch](https://github.com/circumspace/omarchy-solstice-duskwatch-theme)
+[Tundra](https://github.com/circumspace/omarchy-solstice-tundra-theme) · [Nightwatch](https://github.com/circumspace/omarchy-solstice-nightwatch-theme) · [Reef](https://github.com/circumspace/omarchy-solstice-reef-theme) · [Duskwatch](https://github.com/circumspace/omarchy-solstice-duskwatch-theme)
 
 ## License
 

@@ -1,6 +1,6 @@
 mode = "light"
 
-# Solstice Crimson — Crimson4.dp: original rose and sand, with rose-tinted chrome instead of sage.
+# Solstice Crimson — Crimson4.dp: original rose and sand, with sage and steel surfaces.
 # btop uses accent on selection. Terminals use the explicit selection pair.
 accent               = "#82254D"
 selection            = "#DCB1BD"
@@ -8,15 +8,15 @@ selection_background = "#A93F6C"
 selection_foreground = "#FFFFFF"
 
 background           = "#F2E9D9"
-dark_background      = "#91707E"
-darker_background    = "#64525A"
-lighter_background   = "#DFD7DA"
+dark_background      = "#9CB9AF"
+darker_background    = "#65819C"
+lighter_background   = "#D6E4DF"
 
 foreground           = "#000000"
-dark_foreground      = "#64525A"
-light_foreground     = "#64525A"
+dark_foreground      = "#303A38"
+light_foreground     = "#303A38"
 bright_foreground    = "#000000"
-muted                = "#64525A"
+muted                = "#303A38"
 
 # Bright variants use deeper ink on light paper.
 orange               = "#AF491F"
